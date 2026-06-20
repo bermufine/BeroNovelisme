@@ -10,9 +10,19 @@
             "https://streams2.sofast.tv/WiseM3U8_11/sofast/cleanhls/master.m3u8"
           ],
           "subtitleNovela": "All Channel",
-          "numberNovela": "399",
+          "numberNovela": "398",
           "thumbNovela": "https://od.lk/s/NDZfOTE2MTk5NjBf/naijagoldtv.png",
           "titleNovela": "NAIJA GOLD TV"
+        },
+        {
+          "descriptionNovela": "Amore Novelas tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
+          "sourceNovela": [
+            "https://admin.digitz-tv.com/hls/amore/index.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "399",
+          "thumbNovela": "https://od.lk/s/NDZfOTMwNTc5NThf/AmoreNovelas.png",
+          "titleNovela": "AMORE NOVELAS"
         },
         {
           "descriptionNovela": "NOVELAS tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
@@ -43,6 +53,26 @@
           "numberNovela": "421",
           "thumbNovela": "https://od.lk/s/NDZfNzAzMTE3NDBf/top-novelastv.png",
           "titleNovela": "TOP NOVELAS"
+        },
+        {
+          "descriptionNovela": "Filamu TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries et de la musique locale du Haut-Katanga, en particulier de la ville de Lubumbashi. Elle met en lumière les talents congolais à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture lushoise, LOLLYWOOD HD TV diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale. ",
+          "sourceNovela": [
+            "https://stream.berosat.live/hls/filamu-tv/filamu-tv.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "176",
+          "thumbNovela": "https://od.lk/s/NDZfOTMwNTc5MjBf/Filamutv.jpg",
+          "titleNovela": "FILAMU TV"
+        },
+        {
+          "descriptionNovela": "Kinoiserie TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries et de la musique locale du Haut-Katanga, en particulier de la ville de Lubumbashi. Elle met en lumière les talents congolais à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture lushoise, LOLLYWOOD HD TV diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale. ",
+          "sourceNovela": [
+            "https://stream.berosat.live/hls/kinoiserie-tv/kinoiserie-tv.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "177",
+          "thumbNovela": "https://od.lk/s/NDZfOTMwNTc5MjFf/Kinoiserie.jpg",
+          "titleNovela": "KINOISERIE TV"
         },
         {
           "descriptionNovela": "FREQUENCE NOVELAS tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
