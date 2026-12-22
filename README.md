@@ -15,39 +15,19 @@
           "titleNovela": "NAIJA GOLD TV"
         },
         {
-          "descriptionNovela": "Amore Novelas tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
-          "sourceNovela": [
-            "https://admin.digitz-tv.com/hls/amore/index.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "399",
-          "thumbNovela": "https://od.lk/s/NDZfOTMwNTc5NThf/AmoreNovelas.png",
-          "titleNovela": "AMORE NOVELAS"
-        },
-        {
           "descriptionNovela": "NOVELAS tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
           "sourceNovela": [
-            "https://vavoo.to/play/1626033852/index.m3u8"
+            "http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8"
           ],
           "subtitleNovela": "All Channel",
           "numberNovela": "400",
           "thumbNovela": "https://od.lk/s/NDZfODkxNTg1NTFf/novelas.jpeg",
           "titleNovela": "NOVELAS"
-        },
-        {
-          "descriptionNovela": "NOVELAS Plus tv est une chaine specialise au series  series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
-          "sourceNovela": [
-            "https://vavoo.to/play/3248193038/index.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "401",
-          "thumbNovela": "https://od.lk/s/NDZfODkxNjgwMzZf/novelasPlustv.jpeg",
-          "titleNovela": "NOVELAS PLUS"
-        },
-         {
+    },   
+    {
           "descriptionNovela": "Top Novelas TV est une chaine divertissement, des films et series Novelas mexicains, Bresiliennes, Europeens et autres",
           "sourceNovela": [
-            "https://stream.berosat.live:19360/top-novelas/top-novelas.m3u8"
+            "https://pro-iptv.berosat.live/hls/bero-novelas/index.m3u8"
           ],
           "subtitleNovela": "All Channel",
           "numberNovela": "421",
@@ -124,6 +104,16 @@
           "thumbNovela": "https://od.lk/s/NDZfODg3ODkzMjJf/stromcastNovelastv.png",
           "titleNovela": "STROMCAST NOVELAS"
         },
+         {
+          "descriptionNovela": "tf1_series_films tv est une chaine specialise au series  series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
+          "sourceNovela": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "401",
+          "thumbNovela": "https://od.lk/s/NDZfODkxNjgwMzZf/novelasPlustv.jpeg",
+          "titleNovela": "TF1 SERIES"
+        },
         {
           "descriptionNovela": "CINEMA YORUBA tv est une chaine specialise au series Africaines avec tant des emotions ",
           "sourceNovela": [
@@ -185,6 +175,46 @@
           "titleNovela": "ZEE ONE ENGLISH"
         },
         {
+          "descriptionNovela": "Serie Club tv est une chaine specialise au series novelas Francaise et autres",
+          "sourceNovela": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "424",
+          "thumbNovela": "https://od.lk/s/NDZfODU0MTc3MzJf/serieclub.jpeg",
+          "titleNovela": "SERIE CLUB"
+          },
+          {
+          "descriptionNovela": "Teva TV est une chaine televisee qui diffuse que des series Francais, mexicaines, bresiliens, phillipinesn et autres.",
+          "sourceNovela": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "427",
+          "thumbNovela": "https://od.lk/s/M18yODk0MDk2NjBf/teva.jpeg",
+          "titleNovela": "TEVA TV"
+          },
+           {
+          "descriptionNovela": "AFROLAND TV est une chaine divertissement, des films et series Novelas Africains pour votre divertissement",
+          "sourceNovela": [
+            "https://alt-al.otteravision.com/alt/al/al.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "418",
+          "thumbNovela": "https://od.lk/s/M18yODYwMDA3MDdf/afroland.png",
+          "titleNovela": "AFROLAND TV"
+        },
+         {
+          "descriptionNovela": "AfroLand Nollywood TV est une chaine divertissement, des films et series Novelas Africains pour votre divertissement",
+          "sourceNovela": [
+            "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6076"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "418",
+          "thumbNovela": "https://od.lk/s/M18yODYwMDA3MDdf/afroland.png",
+          "titleNovela": "AFROLAND NOLLY"
+        },
+        {
           "descriptionNovela": "NOLLYWOOD TV tv est une chaine specialise au series  series  Africaines avec tant des Passions et Emotions ",
           "sourceNovela": [
             "http://69.64.57.208/aforevo/playlist.m3u8"
@@ -203,7 +233,7 @@
           "numberNovela": "414",
           "thumbNovela": "https://od.lk/s/NDZfODg3ODk0NTFf/nollywoodEpic.jpg",
           "titleNovela": "NOLLYWOOD EPIC"
-        },
+        }, 
         {
           "descriptionNovela": "AFRO MAGIC TV tv est une chaine specialise au series  series Nigerians et autres Africaines savec tant des Passions et Emotions",
           "sourceNovela": [
@@ -233,16 +263,6 @@
           "numberNovela": "417",
           "thumbNovela": "https://od.lk/s/NDZfODcyODc2Njlf/mundoserie.jpeg",
           "titleNovela": "MUNDO SERIES"
-        },
-        {
-          "descriptionNovela": "AFROLAND TV est une chaine divertissement, des films et series Novelas Africains pour votre divertissement",
-          "sourceNovela": [
-            "https://alt-al.otteravision.com/alt/al/al.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "418",
-          "thumbNovela": "https://od.lk/s/M18yODYwMDA3MDdf/afroland.png",
-          "titleNovela": "AFROLAND TV"
         },
         {
           "descriptionNovela": "NOVELAS CHANNEL TV est une chaine divertissement, des films et series Novelas mexicains, Bresiliennes, Europeens et autres",
@@ -285,16 +305,6 @@
           "titleNovela": "TVI AFRICA"
           },
           {
-          "descriptionNovela": "Serie Club tv est une chaine specialise au series novelas Francaise et autres",
-          "sourceNovela": [
-            "http://145.239.5.177/355/index.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "424",
-          "thumbNovela": "https://od.lk/s/NDZfODU0MTc3MzJf/serieclub.jpeg",
-          "titleNovela": "SERIE CLUB"
-          },
-          {
           "descriptionNovela": "And TV est une chaine televisee qui diffuse que des series mexicaines, bresiliens, phillipinesn et autres....",
           "sourceNovela": [
             "https://amg01117-amg01117c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8"
@@ -315,16 +325,6 @@
           "titleNovela": "STAR+ NOVELAS"
           },
           {
-          "descriptionNovela": "Teva TV est une chaine televisee qui diffuse que des series Francais, mexicaines, bresiliens, phillipinesn et autres.",
-          "sourceNovela": [
-            "http://145.239.5.177/356/index.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "427",
-          "thumbNovela": "https://od.lk/s/M18yODk0MDk2NjBf/teva.jpeg",
-          "titleNovela": "TEVA TV"
-          },
-          {
           "descriptionNovela": "Telemundo accion eé um canal de entretenimento com séries românticas, ação, drama, ficção e outros.",
           "sourceNovela": [
             "https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8"
@@ -343,16 +343,6 @@
           "numberNovela": "429",
           "thumbNovela": "https://od.lk/s/NDZfODcyODcxNDhf/sonyOne.png",
           "titleNovela": "SONY ONE NOVELAS"
-          },
-          {
-          "descriptionNovela": "CANAL+ SERIES est une chaine international de divertissement, des films et series Novelas mexicains, Europeens et Africains pour votre divertissement",
-          "sourceNovela": [
-            "https://vavoo.to/play/4289865749/index.m3u8"
-          ],
-          "subtitleNovela": "All Channel",
-          "numberNovela": "430",
-          "thumbNovela": "https://od.lk/s/M18zMDQ3OTI4NTlf/canalplusSerie.png",
-          "titleNovela": "CANAL+ SERIES"
           },
           {
           "descriptionNovela": "NOVELAS tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
@@ -376,10 +366,37 @@
 
 
 
+ {
+          "descriptionNovela": "CANAL+ SERIES est une chaine international de divertissement, des films et series Novelas mexicains, Europeens et Africains pour votre divertissement",
+          "sourceNovela": [
+            "https://vavoo.to/play/4289865749/index.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "430",
+          "thumbNovela": "https://od.lk/s/M18zMDQ3OTI4NTlf/canalplusSerie.png",
+          "titleNovela": "CANAL+ SERIES"
+          },
+ {
+          "descriptionNovela": "Amore Novelas tv est une chaine specialise au series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
+          "sourceNovela": [
+            "https://admin.digitz-tv.com/hls/amore/index.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "399",
+          "thumbNovela": "https://od.lk/s/NDZfOTMwNTc5NThf/AmoreNovelas.png",
+          "titleNovela": "AMORE NOVELAS"
+ },
 
-
-
-
+ {
+          "descriptionNovela": "tf1_series_films tv est une chaine specialise au series  series novelas mexicaines, Bresiliennes, philipiennes, Africaines avec tant des emotions ",
+          "sourceNovela": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8"
+          ],
+          "subtitleNovela": "All Channel",
+          "numberNovela": "401",
+          "thumbNovela": "https://od.lk/s/NDZfODkxNjgwMzZf/novelasPlustv.jpeg",
+          "titleNovela": "TF1 SERIES"
+        },
 
 
 
